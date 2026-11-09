@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BeautyBooking - szybka i wygodna rezerwacja wizyt w salonie." />
+    <title>BeautyBooking — Strona główna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">✿</span>
+          <span>BeautyBooking</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false">
+          ☰
+        </button>
+
+        <nav class="main-nav" aria-label="Główna nawigacja">
+          <a class="active" href="index.html">Strona główna</a>
+          <a href="uslugi.html">Usługi</a>
+          <a href="moje-rezerwacje.html">Moje rezerwacje</a>
+          <a class="nav-book" href="rezerwacja.html">Rezerwuj</a>
+          <a class="nav-login" href="logowanie.html">Zaloguj</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">PIĘKNO. RELAKS. TWÓJ CZAS.</span>
+
+            <h1>Piękno.<br />Relaks.<br /><em>W Twoim czasie.</em></h1>
+
+            <p>
+              Zarezerwuj wizytę w swoim ulubionym salonie szybko, wygodnie i bez
+              czekania na odpowiedź.
+            </p>
+
+            <div class="hero-actions">
+              <a href="rezerwacja.html" class="btn btn-primary"
+                >Rezerwuj wizytę</a
+              >
+              <a href="logowanie.html" class="btn btn-secondary">Zaloguj się</a>
+            </div>
+
+            <div class="hero-info">
+              <span>✓ Dostępność online 24/7</span>
+              <span>✓ Bezpieczna rezerwacja</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-circle"></div>
+            <div class="beauty-card">
+              <span class="beauty-icon">✿</span>
+              <strong>Twój czas.</strong>
+              <small>Nasza pasja.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">NAJCHĘTNIEJ WYBIERANE</span>
+              <h2>Popularne usługi</h2>
+            </div>
+
+            <a href="uslugi.html" class="text-link">Zobacz wszystkie →</a>
+          </div>
+
+          <div id="popular-services" class="service-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container home-columns">
+          <div class="info-card">
+            <span class="card-icon">◷</span>
+            <span class="eyebrow">NAJBLIŻSZY TERMIN</span>
+            <h3 id="next-slot">Sprawdzanie...</h3>
+            <p>Zarezerwuj wizytę w kilka minut.</p>
+            <a href="rezerwacja.html" class="btn btn-primary btn-small">
+              Sprawdź terminy
+            </a>
+          </div>
+
+          <div class="info-card">
+            <span class="card-icon">⌚</span>
+            <span class="eyebrow">GODZINY OTWARCIA</span>
+
+            <ul class="opening-hours">
+              <li><span>Pon. – Pt.</span><strong>09:00 – 20:00</strong></li>
+              <li><span>Sobota</span><strong>09:00 – 16:00</strong></li>
+              <li><span>Niedziela</span><strong>Nieczynne</strong></li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <span class="card-icon">♡</span>
+            <span class="eyebrow">KONTAKT</span>
+            <h3>BeautyBooking</h3>
+            <p>ul. Piękna 15<br />00-123 Warszawa</p>
+            <a href="tel:+48123456789">+48 123 456 789</a>
+            <br />
+            <a href="mailto:kontakt@beautybooking.pl">
+              kontakt@beautybooking.pl
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container about-grid">
+          <div>
+            <span class="eyebrow">DLACZEGO BEAUTYBOOKING?</span>
+            <h2>Prościej niż telefon.</h2>
+          </div>
+
+          <div>
+            <p class="large-text">
+              BeautyBooking pozwala klientom sprawdzić dostępne terminy i
+              zarezerwować wizytę online — bez dzwonienia i czekania na
+              odpowiedź.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-mark">✿</span>
+          <span>BeautyBooking</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="uslugi.html">Usługi</a>
+          <a href="#">Kontakt</a>
+          <a href="#">Polityka prywatności</a>
+          <a href="#">Regulamin</a>
+        </div>
+
+        <p>© 2026 BeautyBooking</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
