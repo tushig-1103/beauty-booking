@@ -6,7 +6,13 @@
     <meta
       name="description"
       content="BeautyBooking - rezerwacja wizyt w salonie beauty" />
-    <title>BeautyBooking - Salon Beauty</title>
+    <link rel="icon" type="image/png" href="css/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet" />
+    <title>BeautyBooking</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
@@ -15,10 +21,21 @@
 
     <header class="header">
       <div class="container nav">
-        <a href="index.html" class="logo">BeautyBooking</a>
+        <a href="index.html" class="logo">
+          <img src="css/img/favicon.png" alt="" />
+          BeautyBooking
+        </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
-          Menu
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="mainNav">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
         </button>
 
         <nav id="mainNav">
@@ -35,7 +52,6 @@
       <section class="hero">
         <div class="container">
           <h1>Umów wizytę w BeautyBooking</h1>
-          <p>Zarezerwuj wizytę w salonie szybko i wygodnie.</p>
 
           <div class="hero-buttons">
             <a href="rezerwacja.html" class="btn btn-primary">
@@ -49,21 +65,230 @@
 
       <section class="section">
         <div class="container">
-          <h2>Popularne usługi</h2>
-
-          <div class="cards" id="popularServices"></div>
-
-          <div class="center">
-            <a href="uslugi.html" class="btn btn-secondary">
-              Wszystkie usługi
-            </a>
+          <div class="popular-heading">
+            <h2>Popularne usługi</h2>
+            <div class="carousel-controls">
+              <button
+                class="carousel-button"
+                type="button"
+                data-carousel-direction="previous"
+                aria-label="Poprzednie usługi"
+                aria-controls="popularServices">
+                <span aria-hidden="true">&lsaquo;</span>
+              </button>
+              <button
+                class="carousel-button"
+                type="button"
+                data-carousel-direction="next"
+                aria-label="Następne usługi"
+                aria-controls="popularServices">
+                <span aria-hidden="true">&rsaquo;</span>
+              </button>
+            </div>
           </div>
+
+          <div
+            class="cards popular-track"
+            id="popularServices"
+            role="region"
+            aria-label="Popularne usługi salonu">
+            <article class="card popular-card">
+              <img src="css/img/popular/lash.png" alt="Przedłużanie rzęs" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: przedłużanie rzęs">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/hair.png" alt="Stylizacja włosów" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: stylizacja włosów">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/makeup.png" alt="Makijaż" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: makijaż">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/manicure.png" alt="Manicure" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: manicure">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/pedicure.png" alt="Pedicure" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: pedicure">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/skincare.png" alt="Pielęgnacja skóry" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: pielęgnacja skóry">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+            <article class="card popular-card">
+              <img src="css/img/popular/massage.png" alt="Masaż" />
+              <a
+                class="popular-booking-link"
+                href="rezerwacja.html"
+                aria-label="Zarezerwuj: masaż">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="3.75"
+                    y="5.25"
+                    width="16.5"
+                    height="15"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="M7.5 3.75v3M16.5 3.75v3M3.75 9.25h16.5M8 13h2.5M13.5 13H16M8 16.5h2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </a>
+            </article>
+          </div>
+
         </div>
       </section>
 
       <section class="section section-light">
         <div class="container info-grid">
-          <div>
+          <div class="opening-hours-column">
             <h2>Godziny otwarcia</h2>
 
             <ul class="opening-hours">
@@ -77,23 +302,113 @@
             </ul>
           </div>
 
-          <div>
+          <div class="contact-column">
             <h2>Kontakt</h2>
 
-            <p>ul. Piękna 10</p>
-            <p>00-001 Warszawa</p>
-            <p>Telefon: 500 600 700</p>
-            <p>Email: kontakt@beautybooking.pl</p>
+            <address class="contact-list">
+              <a
+                class="contact-item"
+                href="https://maps.google.com/?q=ul.+Pi%C4%99kna+10,+00-001+Warszawa"
+                target="_blank"
+                rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                </svg>
+                <span>ul. Piękna 10, 00-001 Warszawa</span>
+              </a>
+              <a class="contact-item" href="tel:+48500600700">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="m7 3 3 4-2 2c1.2 2.4 2.6 3.8 5 5l2-2 4 3-1.2 4c-.2.7-.9 1.1-1.6 1C8 18.8 5.2 16 4 7.8c-.1-.7.3-1.4 1-1.6L7 3Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round" />
+                </svg>
+                <span>+48 500 600 700</span>
+              </a>
+              <a class="contact-item" href="mailto:kontakt@beautybooking.pl">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <path
+                    d="m4 7 8 6 8-6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                <span>kontakt@beautybooking.pl</span>
+              </a>
+              <a
+                class="contact-item"
+                href="https://www.instagram.com/beautybooking.warszawa/"
+                target="_blank"
+                rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="1.8" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+                <span>@beautybooking.warszawa</span>
+              </a>
+              <a
+                class="contact-item"
+                href="https://www.facebook.com/beautybooking.warszawa/"
+                target="_blank"
+                rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.7V1.4A22 22 0 0 0 15.2 1C12.7 1 11 2.5 11 5.3V9H8v4h3v8h3Z"
+                    fill="currentColor" />
+                </svg>
+                <span>BeautyBooking Warszawa</span>
+              </a>
+            </address>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section section-light">
         <div class="container availability">
-          <h2>Najbliższy wolny termin</h2>
-          <p id="nearestSlot">Sprawdzanie dostępności...</p>
-
-          <a href="rezerwacja.html" class="btn btn-primary"> Zarezerwuj </a>
+          <div class="availability-card">
+            <div class="availability-copy">
+              <h2>Umów wizytę</h2>
+              <p class="availability-description">
+                Wybierz usługę i dogodny termin.
+              </p>
+            </div>
+            <a href="rezerwacja.html" class="btn btn-primary">
+              Zobacz dostępne terminy
+              <span class="availability-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
@@ -106,5 +421,7 @@
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/popular-services.js"></script>
   </body>
 </html>

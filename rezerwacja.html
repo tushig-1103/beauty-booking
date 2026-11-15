@@ -3,16 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="css/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet" />
     <title>Rezerwacja - BeautyBooking</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
-  <body>
+  <body class="booking-page">
     <header class="header">
       <div class="container nav">
-        <a href="index.html" class="logo">BeautyBooking</a>
+        <a href="index.html" class="logo">
+          <img src="css/img/favicon.png" alt="" />
+          BeautyBooking
+        </a>
 
-        <button class="menu-toggle" id="menuToggle">Menu</button>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="mainNav">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
 
         <nav id="mainNav">
           <a href="index.html">Strona główna</a>
@@ -34,61 +53,105 @@
 
       <section class="section">
         <div class="container booking-container">
-          <div class="booking-steps">
-            <span class="active">1. Usługa</span>
-            <span>2. Data</span>
-            <span>3. Godzina</span>
-            <span>4. Dane</span>
-          </div>
+          <ol class="booking-steps" aria-label="Etapy rezerwacji">
+            <li class="active" aria-current="step">1. Usługa</li>
+            <li>2. Data i godzina</li>
+            <li>3. Twoje dane</li>
+            <li>4. Potwierdzenie</li>
+          </ol>
 
-          <form id="bookingForm">
-            <div class="form-group">
-              <label for="service">Usługa</label>
+          <form id="bookingForm" novalidate>
+            <section class="booking-panel" data-booking-panel="1">
+              <h2>Wybierz usługę</h2>
+              <p class="booking-hint">Na co masz dziś ochotę?</p>
+              <div class="form-group">
+                <label for="service">Usługa</label>
+                <select id="service" required>
+                  <option value="">Wybierz usługę</option>
+                  <option value="Przedłużanie rzęs">Przedłużanie rzęs</option>
+                  <option value="Stylizacja włosów">Stylizacja włosów</option>
+                  <option value="Makijaż">Makijaż</option>
+                  <option value="Manicure">Manicure</option>
+                  <option value="Pedicure">Pedicure</option>
+                  <option value="Pielęgnacja skóry">Pielęgnacja skóry</option>
+                  <option value="Masaż">Masaż</option>
+                </select>
+              </div>
+              <div class="booking-actions booking-actions-end">
+                <button class="btn btn-primary" type="button" data-next-step>
+                  Wybierz datę i godzinę <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </section>
 
-              <select id="service" required>
-                <option value="">Wybierz usługę</option>
-              </select>
-            </div>
+            <section class="booking-panel hidden" data-booking-panel="2">
+              <h2>Wybierz datę i godzinę</h2>
+              <p class="booking-hint">Dostępne terminy w salonie</p>
+              <div class="booking-date-time">
+                <div class="form-group">
+                  <label for="date">Data wizyty</label>
+                  <input type="date" id="date" required />
+                </div>
+                <fieldset class="form-group time-fieldset">
+                  <legend>Godzina</legend>
+                  <p class="time-hint" id="timeHint">Najpierw wybierz datę.</p>
+                  <div class="time-slots" id="timeSlots" role="group" aria-label="Dostępne godziny"></div>
+                </fieldset>
+              </div>
+              <div id="bookingError" class="error-message" aria-live="polite"></div>
+              <div class="booking-actions">
+                <button class="btn btn-secondary" type="button" data-previous-step>
+                  <span aria-hidden="true">&larr;</span> Wróć
+                </button>
+                <button class="btn btn-primary" type="button" data-next-step>
+                  Dalej <span aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </section>
 
-            <div class="form-group">
-              <label for="date">Data</label>
-              <input type="date" id="date" required />
-            </div>
-
-            <div class="form-group">
-              <label for="time">Godzina</label>
-
-              <select id="time" required>
-                <option value="">Najpierw wybierz datę</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="name">Imię i nazwisko</label>
-              <input type="text" id="name" required />
-            </div>
-
-            <div class="form-group">
-              <label for="phone">Telefon</label>
-              <input type="tel" id="phone" required />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" required />
-            </div>
-
-            <div
-              id="bookingError"
-              class="error-message"
-              aria-live="polite"></div>
-
-            <button type="submit" class="btn btn-primary">
-              Potwierdź rezerwację
-            </button>
+            <section class="booking-panel hidden" data-booking-panel="3">
+              <h2>Twoje dane</h2>
+              <p class="booking-hint">Uzupełnij dane, aby potwierdzić wizytę.</p>
+              <div class="booking-details-grid">
+                <div class="form-group">
+                  <label for="firstName">Imię</label>
+                  <input type="text" id="firstName" autocomplete="given-name" required />
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Nazwisko</label>
+                  <input type="text" id="lastName" autocomplete="family-name" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Numer telefonu</label>
+                  <input type="tel" id="phone" autocomplete="tel" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" autocomplete="email" required />
+                </div>
+              </div>
+              <div id="detailsError" class="error-message" aria-live="polite"></div>
+              <div class="booking-actions">
+                <button class="btn btn-secondary" type="button" data-previous-step>
+                  <span aria-hidden="true">&larr;</span> Wróć
+                </button>
+                <button class="btn btn-primary" type="submit">
+                  Potwierdź rezerwację
+                </button>
+              </div>
+            </section>
           </form>
 
-          <div id="bookingSummary" class="summary hidden"></div>
+          <section class="booking-panel booking-success hidden" id="bookingSuccess" aria-live="polite">
+            <div class="success-mark" aria-hidden="true">&check;</div>
+            <h2>Rezerwacja potwierdzona!</h2>
+            <p class="booking-hint">Dziękujemy. Szczegóły wizyty:</p>
+            <dl class="booking-confirmation" id="bookingConfirmation"></dl>
+            <div class="booking-actions booking-actions-center">
+              <a class="btn btn-secondary" href="moje-rezerwacje.html">Moje rezerwacje</a>
+              <a class="btn btn-primary" href="index.html">Strona główna</a>
+            </div>
+          </section>
         </div>
       </section>
     </main>
@@ -101,5 +164,7 @@
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/booking-wizard.js"></script>
   </body>
 </html>

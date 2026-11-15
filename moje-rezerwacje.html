@@ -3,16 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="css/img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet" />
     <title>Moje rezerwacje - BeautyBooking</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
-  <body>
+  <body class="bookings-page">
     <header class="header">
       <div class="container nav">
-        <a href="index.html" class="logo">BeautyBooking</a>
+        <a href="index.html" class="logo">
+          <img src="css/img/favicon.png" alt="" />
+          BeautyBooking
+        </a>
 
-        <button class="menu-toggle" id="menuToggle">Menu</button>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Otwórz menu"
+          aria-expanded="false"
+          aria-controls="mainNav">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
 
         <nav id="mainNav">
           <a href="index.html">Strona główna</a>
@@ -46,5 +65,7 @@
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/my-bookings.js"></script>
   </body>
 </html>
